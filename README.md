@@ -8,7 +8,6 @@
 - 📚 Actualmente estudio la Licenciatura en Ciencias de la Computación
 - 📱 Creo aplicaciones para Android
 - 💻 Desarrollo proyectos con TypeScript, JavaScript, Java, Kotlin, C# y PHP
-- 🚀 Algunos de mis proyectos: `minisuper-hub`, `Proyecto-Clinico`
 - 🌱 Siempre aprendiendo y mejorando mis habilidades para un futuro
 
 ## 🧰 Mi stack
